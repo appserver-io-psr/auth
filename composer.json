@@ -17,16 +17,14 @@
         }
     ],
     "require": {
-        "php": ">=5.4.0",
-        "appserver-io/collections": "~1.0",
-        "appserver-io-psr/servlet": "~4.0",
-        "appserver-io-psr/security": "~1.0",
-        "appserver-io-psr/application": "~1.0"
+        "php": ">=8.2",
+        "appserver-io/collections": "^3.0",
+        "appserver-io-psr/servlet": "^5.0",
+        "appserver-io-psr/security": "^2.0",
+        "appserver-io-psr/application": "^2.0"
     },
     "require-dev": {
-        "appserver-io/http": "~2.0",
-        "appserver-io/build": "~1.0",
-        "appserver-io/storage": "~2.0"
+        "phpunit/phpunit": "^10.5"
     },
     "autoload": {
         "psr-4": {

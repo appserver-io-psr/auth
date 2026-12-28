@@ -31,7 +31,7 @@ use AppserverIo\Collections\ArrayList;
  * @link      https://github.com/appserver-io-psr/auth
  * @link      http://www.appserver.io
  */
-class RealmWrapperTest extends \PHPUnit_Framework_TestCase
+class RealmWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -43,7 +43,7 @@ class RealmWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the Realm interface
-        $stub = $this->getMock('\AppserverIo\Psr\Auth\RealmInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Auth\RealmInterface')->getMock();
 
         // configure the stub
         $stub->expects($this->once())

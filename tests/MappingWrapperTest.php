@@ -31,7 +31,7 @@ use AppserverIo\Collections\ArrayList;
  * @link      https://github.com/appserver-io-psr/auth
  * @link      http://www.appserver.io
  */
-class MappingWrapperTest extends \PHPUnit_Framework_TestCase
+class MappingWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -43,7 +43,7 @@ class MappingWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the Mapping interface
-        $stub = $this->getMock('\AppserverIo\Psr\Auth\MappingInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Auth\MappingInterface')->getMock();
 
         // configure the stub
         $stub->expects($this->once())

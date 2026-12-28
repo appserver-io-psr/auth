@@ -120,7 +120,7 @@ class AuthenticationManagerWrapper implements AuthenticationManagerInterface
      * @return \AppserverIo\Storage\StorageInterface The storage with the authentication types
      * @throws \AppserverIo\Http\Authentication\AuthenticationException Is thrown if the authenticator with the passed key is not available
      */
-    public function getAuthenticator(MappingInterface $mapping = null)
+    public function getAuthenticator(?MappingInterface $mapping = null)
     {
         return $this->getAuthenticationManager()->getAuthenticator($mapping);
     }

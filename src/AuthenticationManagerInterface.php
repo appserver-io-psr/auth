@@ -86,7 +86,7 @@ interface AuthenticationManagerInterface extends ManagerInterface
      * @return \AppserverIo\Storage\StorageInterface The storage with the authentication types
      * @throws \AppserverIo\Http\Authentication\AuthenticationException Is thrown if the authenticator with the passed key is not available
      */
-    public function getAuthenticator(MappingInterface $mapping = null);
+    public function getAuthenticator(?MappingInterface $mapping = null);
 
     /**
      * Returns the configured authentication types.
