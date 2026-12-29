@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Auth;
  * @link      https://github.com/appserver-io-psr/auth
  * @link      http://www.appserver.io
  */
-class AuthenticationManagerWrapperTest extends \PHPUnit_Framework_TestCase
+class AuthenticationManagerWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,11 +41,11 @@ class AuthenticationManagerWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // mock servlet request/response
-        $mockServletRequest = $this->getMock('AppserverIo\Psr\Servlet\Http\HttpServletRequestInterface');
-        $mockServletResponse = $this->getMock('AppserverIo\Psr\Servlet\Http\HttpServletResponseInterface');
+        $mockServletRequest = $this->getMockBuilder('AppserverIo\Psr\Servlet\Http\HttpServletRequestInterface')->getMock();
+        $mockServletResponse = $this->getMockBuilder('AppserverIo\Psr\Servlet\Http\HttpServletResponseInterface')->getMock();
 
         // create a stub for the AuthenticationManager interface
-        $stub = $this->getMock('\AppserverIo\Psr\Auth\AuthenticationManagerInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Auth\AuthenticationManagerInterface')->getMock();
 
         // configure the stub
         $stub->expects($this->once())

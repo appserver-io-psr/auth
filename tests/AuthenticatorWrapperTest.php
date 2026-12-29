@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Auth;
  * @link      https://github.com/appserver-io-psr/auth
  * @link      http://www.appserver.io
  */
-class AuthenticatorWrapperTest extends \PHPUnit_Framework_TestCase
+class AuthenticatorWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,7 +41,7 @@ class AuthenticatorWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the Authenticator interface
-        $stub = $this->getMock('\AppserverIo\Psr\Auth\AuthenticatorInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Auth\AuthenticatorInterface')->getMock();
 
         // configure the stub
         $stub->expects($this->once())

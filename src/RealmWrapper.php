@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Psr\Auth;
 
-use AppserverIo\Lang\String;
+use AppserverIo\Lang\Strng;
 use AppserverIo\Psr\Security\Auth\Callback\CallbackHandlerInterface;
 
 /**
@@ -97,12 +97,12 @@ class RealmWrapper implements RealmInterface
     /**
      * Tries to authenticate the user with the passed username and password.
      *
-     * @param \AppserverIo\Lang\String $username The name of the user to authenticate
-     * @param \AppserverIo\Lang\String $password The password used for authentication
+     * @param \AppserverIo\Lang\Strng $username The name of the user to authenticate
+     * @param \AppserverIo\Lang\Strng $password The password used for authentication
      *
      * @return \AppserverIo\Security\PrincipalInterface|null The authenticated user principal
      */
-    public function authenticate(String $username, String $password)
+    public function authenticate(Strng $username, Strng $password)
     {
         return $this->getRealm()->authenticate($username, $password);
     }
@@ -110,12 +110,12 @@ class RealmWrapper implements RealmInterface
     /**
      * Tries to authenticate the user with the passed username and callback handler.
      *
-     * @param \AppserverIo\Lang\String                                         $username        The name of the user to authenticate
+     * @param \AppserverIo\Lang\Strng                                         $username        The name of the user to authenticate
      * @param \AppserverIo\Psr\Security\Auth\Callback\CallbackHandlerInterface $callbackHandler The callback handler used to load the credentials
      *
      * @return \AppserverIo\Security\PrincipalInterface|null The authenticated user principal
      */
-    public function authenticateByUsernameAndCallbackHandler(String $username, CallbackHandlerInterface $callbackHandler)
+    public function authenticateByUsernameAndCallbackHandler(Strng $username, CallbackHandlerInterface $callbackHandler)
     {
         return $this->getRealm()->authenticateByUsernameAndCallbackHandler($username, $callbackHandler);
     }
